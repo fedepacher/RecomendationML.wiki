@@ -1,4 +1,4 @@
-##Adaptation to our working repositories
+## Adaptation to our working repositories
 
 The recommendation is that the sum of labels, scope and description should not exceed 72 characters (recommendation <=50). From 72 characters github will separate and will not be complete in the commit history.
 
